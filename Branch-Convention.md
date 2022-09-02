@@ -1,6 +1,6 @@
 - 브랜치는 크게 `main`, `develop`, `work`의 3 종류로 나뉜다.
 
-- 브랜치를 merge하기 전에 반드시 상위 브랜치(merge의 대상 브랜치)에서 rebase를 먼저한 후, merge한다.
+- 브랜치를 merge하기 전에 반드시 상위 브랜치(merge의 대상 브랜치)에서 먼저 rebase 받은 후, merge한다.
 
 - `main` 브랜치에는 한 스프린트가 끝난 후에만 merge한다.
 
