@@ -33,23 +33,20 @@ final class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        setupLayout()
         attribute()
+        layout()
     }
 
     // MARK: - Method
 
     private func attribute() {
         // 배경위에 올리는 요소들 (배경색, 버튼 등)
-        setupButton()
+        view.background = .white
+        view.addSubView(button)
     }
 
     private func layout() {
-       
-    }
-    
-    private func setupButton() {
-
+       button.topAnchor.constraint(view.topAnchor, constraint: 30).isActive = true
     }
 ...
 }
