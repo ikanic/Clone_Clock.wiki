@@ -1,3 +1,5 @@
+- ViewController 안의 요소들은 `Property`, `View`, `Life Cycle`, `Method` 순으로 작성한다.
+
 ## ViewController 정의
 
 ```swift
