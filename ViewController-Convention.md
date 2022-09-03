@@ -51,10 +51,6 @@ final class ViewController: UIViewController {
 ...
 }
 
-extension ViewController {
-
-}
-
 // MARK: - UICollectionViewDelegate
 
 extension ViewController {
