@@ -11,7 +11,7 @@ let view: UIView = {
 - text를 사용할 수 있는 뷰들은 선언시 반드시 .text 요소를 초기화시킨다.
 ```swift
 private lazy var label: UILabelView = {
-    $0.text = "기본 내용" // text의 내용이 바뀔 수 있다하더라도 반드시 초기화(""와 같은 빈 텍스트로라도 반드시 초기화 해주어야 함)
+    $0.text = "기본 내용" // text의 내용이 바뀔 수 있다하더라도 반드시 초기화 (""와 같은 빈 텍스트로라도 반드시 초기화해야 함)
     $0.translatesAutoresizingMaskIntoConstraints = false
     return $0
 }(UILabelView())
