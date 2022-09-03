@@ -8,7 +8,7 @@
 |6|[Issue Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Issue-Convention)|이슈 생성에 관한 컨벤션입니다.|2022.08.26 (금)|
 |7|[Branch Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Branch-Convention)|브랜치에 관한 컨벤션입니다.|2022.09.03 (토) 01:10|
 |8|[Commit Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|2022.08.26 (금)|
-|9|[Pull Request Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|2022.08.26 (금)|
+|9|[Pull Request Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Pull-Request-Convention)|풀 리퀘스트에 관한 컨벤션입니다.|2022.09.03 (토) 18:45|
 |10|[Code Review Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Code-Review-Convention)|코드 리뷰 문화에 관한 컨벤션입니다.|2022.08.26 (금)|
 |11|[Sprint Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Sprint-Convention)|스프린트에 관한 컨벤션입니다.|2022.09.03 (토) 01:10|
 |12|[ViewController Convention](https://github.com/MacroUnit/Clone_Clock/wiki/ViewController-Convention)|뷰컨트롤러 작성방법에 대한 컨벤션입니다.|2022.09.03 (토) 15:10|
