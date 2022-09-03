@@ -1,6 +1,15 @@
-- ViewController 안의 요소들은 `Property`, `View`, `Life Cycle`, `Method` 순으로 작성한다.
+- `ViewController` 안의 요소들은 `Property`, `View`, `Life Cycle`, `Method` 순으로 작성한다.
+- `ViewController`의 `View`는 아래와 같은 형식으로 작성한다.
+```swift
+let view: UIView = {
+    $0.translatesAutoresizingMaskIntoConstraints = false
+    return $0
+}(UIView())
+```
+- `Life Cycle` 내부에는 최소한의 코드만 작성한다.
+- `ViewController` 안에 뷰를 배치하는 것은 `attribute`, 뷰들을 꾸미는 것은 `layout`이라는 `Method` 안에 작성한다.
 
-## ViewController 정의
+## ViewController 예시
 
 ```swift
 import UIKit
