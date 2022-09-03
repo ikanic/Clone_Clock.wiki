@@ -1,7 +1,7 @@
 |No.|제목|설명|최종 수정일|
 |-|-|-|-|
 |1|[Task Plan Numbers](https://www.icloud.com/numbers/0265NEqIIEwCc3HWKhWA97oAw)|Task에 대한 계획을 적어둔 넘버스 파일입니다.|상시|
-|2|[gitmessage 사용법](https://github.com/MacroUnit/Clone_Clock/wiki/gitmessage-%EC%82%AC%EC%9A%A9%EB%B2%95)|gitmessage 사용방법입니다.||
+|2|[gitmessage 사용법](https://github.com/MacroUnit/Clone_Clock/wiki/gitmessage-%EC%82%AC%EC%9A%A9%EB%B2%95)|gitmessage 사용방법입니다.|2022.09.03 (토) 17:47|
 |3|[Swift Code Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Swift-Code-Convention)|코드에 관한 컨벤션입니다.||
 |4|[Scrum & Reflection Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Scrum-&-Reflection-Convention)|데일리 스크럼과 스프린트 리플렉션에 관한 컨벤션입니다.||
 |5|[Issue Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Issue-Convention)|이슈 생성에 관한 컨벤션입니다.||
