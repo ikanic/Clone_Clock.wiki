@@ -1,4 +1,4 @@
-- 프로젝트를 처음 Clone 받으면 반드시 터미널 상에서 프로젝트 경로로 들어가서 아래의 명령어를 사용하여 `.gitmessage` 사용할 수 있도록 해야함
+- 터미널 상에서 프로젝트 경로로 들어가서 아래의 명령어를 사용하여 `.gitmessage` 사용할 수 있도록 해야함
 ```shell
 git config --global commit.template .github/.gitmessage
 ```
