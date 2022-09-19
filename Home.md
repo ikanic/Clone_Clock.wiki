@@ -4,7 +4,7 @@
 |2|[gitmessage 사용법](https://github.com/MacroUnit/Clone_Clock/wiki/gitmessage-%EC%82%AC%EC%9A%A9%EB%B2%95)|gitmessage 사용방법입니다.|2022.09.03 (토) 17:45|
 |3|[Swift Code Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Swift-Code-Convention)|코드에 관한 컨벤션입니다.|2022.08.26 (금)|
 |4|[Resource Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Resource-Convention)|리소스에 관한 컨벤션입니다.|2022.09.03 (토) 17:45|
-|5|[Scrum & Retrospective Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Scrum-&-Retrospective-Convention)|데일리 스크럼과 스프린트 리플렉션에 관한 컨벤션입니다.|2022.08.26 (금)|
+|5|[Scrum & Retrospective Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Scrum-&-Retrospective-Convention)|데일리 스크럼과 스프린트 회고에 관한 컨벤션입니다.|2022.08.26 (금)|
 |6|[Issue Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Issue-Convention)|이슈 생성에 관한 컨벤션입니다.|2022.08.26 (금)|
 |7|[Branch Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Branch-Convention)|브랜치에 관한 컨벤션입니다.|2022.09.03 (토) 01:10|
 |8|[Commit Convention](https://github.com/MacroUnit/Clone_Clock/wiki/Commit-Convention)|커밋을 할 때 지켜야할 컨벤션입니다.|2022.08.26 (금)|
